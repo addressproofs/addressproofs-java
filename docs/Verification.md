@@ -13,7 +13,7 @@
 |**customerRef** | **String** |  |  |
 |**chain** | **String** |  |  [optional] |
 |**expectedAddress** | **String** |  |  [optional] |
-|**url** | **URI** | The signing link to send to the customer, while pending. Single-use. |  [optional] |
+|**url** | **URI** | The signing link to send to the customer, while pending. Single-use. It points to the shared signing page (verify.addressproofs.com) or to the organization&#39;s own signing domain. |  [optional] |
 |**redirectUrl** | **String** |  |  [optional] |
 |**metadata** | **Map&lt;String, Object&gt;** |  |  [optional] |
 |**createdAt** | **OffsetDateTime** |  |  |
